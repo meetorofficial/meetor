@@ -346,7 +346,7 @@ function buildForm(){
 }
 
 /* ===== MEETOR 제출 (자동 수집) ===== */
-const MEETOR_ENDPOINT = "여기에_구글_앱스스크립트_웹앱_URL_붙여넣기";  // ← _멘토폼_자동수집_설정가이드.txt 참고
+const MEETOR_ENDPOINT = "https://script.google.com/macros/s/AKfycby_IwMIgKjLGWOJEl2In10MLiyB_xy3f0ZgsYb6dDc9cMxKvyTVrbGLPnl_z9nHjFn3/exec";  // 멘토 프로필 자동수집 (Apps Script 웹앱)
 async function submitToMeetor(){
   const btn=document.getElementById('submitBtn'), stat=document.getElementById('submitStat');
   const c=model.contact||{}, b=model.basic||{};
